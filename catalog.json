@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Mutual NDA (Standard Terms)",
+    "description": "Standard terms for a mutual non-disclosure agreement, created by a committee of over 40 attorneys representing technology vendors, procurement teams, boutique firms, and Big Law.",
+    "filename": "Mutual-NDA.md"
+  },
+  {
+    "name": "Mutual NDA (Cover Page)",
+    "description": "Cover page template for the Common Paper Mutual NDA. Parties fill in the business-specific terms and sign this page, which incorporates the Standard Terms by reference.",
+    "filename": "Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Cloud Service Agreement (CSA)",
+    "description": "Standard agreement for selling and buying cloud software and SaaS products, covering subscription terms, order forms, and standard terms for cloud service delivery.",
+    "filename": "CSA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Standard agreement for early-stage product design partnerships, allowing a vendor to work closely with a design partner to co-develop and test a product.",
+    "filename": "design-partner-agreement.md"
+  },
+  {
+    "name": "Service Level Agreement (SLA)",
+    "description": "Standard service level agreement defining uptime commitments and remedies, designed for use with the Common Paper Cloud Service Agreement.",
+    "filename": "sla.md"
+  },
+  {
+    "name": "Professional Services Agreement (PSA)",
+    "description": "Standard agreement for professional and consulting services engagements, covering statements of work, deliverables, and related legal terms.",
+    "filename": "psa.md"
+  },
+  {
+    "name": "Data Processing Agreement (DPA)",
+    "description": "Standard agreement governing how a vendor processes personal data on behalf of a customer, addressing GDPR, CCPA, and other data protection requirements.",
+    "filename": "DPA.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Standard agreement for licensing software to customers, covering license grants, restrictions, maintenance, support, and associated commercial terms.",
+    "filename": "Software-License-Agreement.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Standard agreement for channel, reseller, and referral partnerships, covering partner obligations, revenue sharing, and intellectual property terms.",
+    "filename": "Partnership-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Short-term agreement for product trials and evaluations, allowing a prospective customer to test a product before committing to a full commercial contract.",
+    "filename": "Pilot-Agreement.md"
+  },
+  {
+    "name": "Business Associate Agreement (BAA)",
+    "description": "Standard HIPAA business associate agreement for vendors handling protected health information (PHI) on behalf of covered entities.",
+    "filename": "BAA.md"
+  },
+  {
+    "name": "AI Addendum",
+    "description": "Standard addendum addressing AI-specific provisions such as acceptable use, data handling, and model training restrictions, for use alongside other Common Paper agreements.",
+    "filename": "AI-Addendum.md"
+  }
+]
